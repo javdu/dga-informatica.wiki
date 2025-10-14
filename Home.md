@@ -1,10 +1,12 @@
-# Nombre del Proyecto
+# DIRECCION DE INFORMATIVA - DIRECCION GENERAL DE ALUMNOS - FCE
 
-Repositorio de resoluciones y documentación
+Repositorio de resoluciones y documentación general del área 
 
 ## Descripción General
 
-Este repositorio contiene un conjunto de resoluciones y documentos técnicos que abordan distintas problemáticas y soluciones dentro de [área o contexto]. Su objetivo principal es servir como referencia, consulta y base para el desarrollo de proyectos de programación relacionados.
+Este espacio fue creado con el propósito de brindar apoyo y orientación al personal del área y a otras dependencias afines. Reúne un conjunto de resoluciones y documentos técnicos que abordan diversas temáticas vinculadas al quehacer diario del sector, con impacto directo en la comunidad docente, nodocente y estudiantil.
+
+Su objetivo principal es servir como fuente de referencia, consulta y base para el desarrollo de proyectos de programación relacionados.
 
 ## Contenido
 
