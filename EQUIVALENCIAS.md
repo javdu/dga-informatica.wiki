@@ -22,11 +22,14 @@ A continuación se listan las resoluciones incluidos:
 |CS Nº 335/21               |Régimen de equivalencias de **asignaturas** de CPN, LA Y LE 2003 Y CP 2019 para LA 2022|https://bo.unsa.edu.ar/cs/R2021/R-CS-2021-0335.PDF|
 |CS Nº 338/21               |Régimen de correlatividades de LE 2022|https://bo.unsa.edu.ar/cs/R2021/R-CS-2021-0338.PDF|
 |CS Nº 339/21               |Régimen de equivalencias de **asignaturas** de CPN, LA Y LE 2003 Y CP 2019 para LE 2022|https://bo.unsa.edu.ar/cs/R2021/R-CS-2021-0339.PDF|
+|CDECO Nº 378/21               |Régimen de equivalencias de **asignaturas** de Plan 1985 para CP 2019|https://bo.unsa.edu.ar/cdeco/R2021/R-CDECO-2021-0378.pdf|
 |CDECO Nº 164/23               |Reconocimiento de asignaturas **optativas** de LA 2003 y LE 2003 para la carrera CP 2019|https://bo.unsa.edu.ar/cdeco/R2023/R-CDECO-2023-0164.pdf|
 |CDECO Nº 272/23               |Régimen de equivalencias de **asignaturas** de LE 2022 para CP 2019|https://bo.unsa.edu.ar/cdeco/R2023/R-CDECO-2023-0272.pdf|
 |CDECO Nº 509/23               |Régimen de equivalencias de **asignaturas** de LA 2022 para CP 2019|https://bo.unsa.edu.ar/cdeco/R2023/R-CDECO-2023-0509.pdf|
+|CDECO Nº 215/24               |Régimen de equivalencias de **asignaturas** entre LA 2022 y LE 2022|https://bo.unsa.edu.ar/cdeco/R2024/R-CDECO-2024-0215.pdf|
 |CDECO Nº 649/24               |Régimen de reconocimiento de actividades curriculares **optativas** de CP 2019, LA 2022 y LE 2022|https://bo.unsa.edu.ar/cdeco/R2024/R-CDECO-2024-0649.pdf|
 |CDECO Nº 18/25                |Régimen de reconocimiento de **asignaturas** aprobadas en planes de estudio 1985.|https://bo.unsa.edu.ar/cdeco/R2025/R-CDECO-2025-0018.pdf|
+|CDECO Nº 207/25                |Régimen de reconocimiento de **asignaturas** aprobadas en planes de estudio 1973 a CP 2019 LA y LE 2022.|https://bo.unsa.edu.ar/cdeco/R2025/R-CDECO-2025-0207.pdf|
 |CDECO Nº 310/25               |Régimen de reconocimiento de asignaturas **optativas** entre las carreras de CP 2019, LA 2022 y LE 2022.| https://bo.unsa.edu.ar/cdeco/R2025/R-CDECO-2025-0310.pdf|
 
 ## Cómo usar este repositorio
