@@ -12,7 +12,7 @@ Su objetivo principal es servir como fuente de referencia, consulta y base para 
 
 A continuación se listan las resoluciones incluidos:
 
-| Nombre/Resolución            | Descripción breve                                                            | URL                  |
+| Nº Resolución            | Descripción breve                                                            | URL                  |
 |------------------------------|------------------------------------------------------------------------------|----------------------|
 |CDECO Nº 777/09               |Régimen de reconocimiento de materias **optativas** de CPN, LA y LE planes de estudios 1985 y 2003|https://bo.unsa.edu.ar/cdeco/R2009/R-CDECO-2009-0777.pdf|
 |CDECO Nº 459/11               |Régimen de reconocimiento de **asignaturas** entre las carreras de CPN. LA y LE, planes de estudios 2003|https://bo.unsa.edu.ar/cdeco/R2011/R-CDECO-2011-0459.pdf|
