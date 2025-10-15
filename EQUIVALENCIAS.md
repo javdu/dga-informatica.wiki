@@ -16,8 +16,12 @@ A continuación se listan las resoluciones incluidos:
 |------------------------------|------------------------------------------------------------------------------|----------------------|
 |CDECO Nº 777/09               |Régimen de reconocimiento de materias **optativas** de CPN, LA y LE planes de estudios 1985 y 2003|https://bo.unsa.edu.ar/cdeco/R2009/R-CDECO-2009-0777.pdf|
 |CDECO Nº 459/11               |Régimen de reconocimiento de **asignaturas** entre las carreras de CPN. LA y LE, planes de estudios 2003|https://bo.unsa.edu.ar/cdeco/R2011/R-CDECO-2011-0459.pdf|
-|CDECO Nº 440/18               |Régimen de equivalencias de **asignaturas** de CPN, LA y LE 2003 para CP 2019 Y Régimen de correlatividades de CP 2019 |https://bo.unsa.edu.ar/cs/R2018/R-CS-2018-0440.pdf|
+|CS Nº 440/18               |Régimen de equivalencias de **asignaturas** de CPN, LA y LE 2003 para CP 2019 Y Régimen de correlatividades de CP 2019 |https://bo.unsa.edu.ar/cs/R2018/R-CS-2018-0440.pdf|
 |CDECO Nº 203/20               |Régimen de equivalencias de **asignaturas** de CP 2019 para LA 2003 y LE 2003|https://bo.unsa.edu.ar/cdeco/R2020/R-CDECO-2020-0203.pdf|
+|CS Nº 334/21               |Régimen de correlatividades de LA 2022|https://bo.unsa.edu.ar/cs/R2021/R-CS-2021-0334.PDF|
+|CS Nº 335/21               |Régimen de equivalencias de **asignaturas** de CPN, LA Y LE 2003 Y CP 2019 para LA 2022|https://bo.unsa.edu.ar/cs/R2021/R-CS-2021-0335.PDF|
+|CS Nº 338/21               |Régimen de correlatividades de LE 2022|https://bo.unsa.edu.ar/cs/R2021/R-CS-2021-0338.PDF|
+|CS Nº 339/21               |Régimen de equivalencias de **asignaturas** de CPN, LA Y LE 2003 Y CP 2019 para LE 2022|https://bo.unsa.edu.ar/cs/R2021/R-CS-2021-0339.PDF|
 |CDECO Nº 164/23               |Reconocimiento de asignaturas **optativas** de LA 2003 y LE 2003 para la carrera CP 2019|https://bo.unsa.edu.ar/cdeco/R2023/R-CDECO-2023-0164.pdf|
 |CDECO Nº 272/23               |Régimen de equivalencias de **asignaturas** de LE 2022 para CP 2019|https://bo.unsa.edu.ar/cdeco/R2023/R-CDECO-2023-0272.pdf|
 |CDECO Nº 509/23               |Régimen de equivalencias de **asignaturas** de LA 2022 para CP 2019|https://bo.unsa.edu.ar/cdeco/R2023/R-CDECO-2023-0509.pdf|
