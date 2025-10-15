@@ -1,4 +1,5 @@
 DIRECCIÓN DE INFORMATIVA - DIRECCIÓN GENERAL DE ALUMNOS - FACULTAD DE CIENCIAS ECONÓMICAS JURÍDICAS Y SOCIALES - UNSa
+
 Repositorio de resoluciones y documentación general del área 
 
 ## Descripción General
@@ -22,7 +23,6 @@ A continuación se listan las resoluciones incluidos:
 |CDECO Nº 203/20               |Régimen de equivalencias de **asignaturas** de CP 2019 para LA 2003 y LE 2003|https://bo.unsa.edu.ar/cdeco/R2020/R-CDECO-2020-0203.pdf|
 |CDECO Nº 272/23               |Régimen de equivalencias de **asignaturas** de LE 2022 para CP 2019|https://bo.unsa.edu.ar/cdeco/R2023/R-CDECO-2023-0272.pdf|
 |CDECO Nº 509/23               |Régimen de equivalencias de **asignaturas** de LA 2022 para CP 2019|https://bo.unsa.edu.ar/cdeco/R2023/R-CDECO-2023-0509.pdf|
-*Agrega aquí tantas filas como documentos tenga tu repositorio.*
 
 ## Cómo usar este repositorio
 
