@@ -1,5 +1,4 @@
-# DIRECCION DE INFORMATIVA - DIRECCION GENERAL DE ALUMNOS - FCE
-
+DIRECCIÓN DE INFORMATIVA - DIRECCIÓN GENERAL DE ALUMNOS - FACULTAD DE CIENCIAS ECONÓMICAS JURÍDICAS Y SOCIALES - UNSa
 Repositorio de resoluciones y documentación general del área 
 
 ## Descripción General
@@ -14,11 +13,15 @@ A continuación se listan las resoluciones incluidos:
 
 | Nombre/Resolución            | Descripción breve                                                            | URL                  |
 |------------------------------|------------------------------------------------------------------------------|----------------------|
-|CDECO Nº 18/25                | Régimen de Reconocimiento de asignaturas aprobadas en planes de estudio 1985.|https://bo.unsa.edu.ar/cdeco/R2025/R-CDECO-2025-0018.pdf|
-| Resolución 2                 | Aborda la solución para [problema 2].                 |
-| Documento de buenas prácticas| Recomendaciones generales para el desarrollo.         |
-| ...                          | ...                                                   |
-
+|CDECO Nº 777/09               |Régimen de reconocimiento de materias **optativas** de CPN, LA y LE planes de estudios 1985 y 2003|https://bo.unsa.edu.ar/cdeco/R2009/R-CDECO-2009-0777.pdf|
+|CDECO Nº 459/11               |Régimen de reconocimiento de **asignaturas** entre las carreras de CPN. LA y LE, planes de estudios 2003|https://bo.unsa.edu.ar/cdeco/R2011/R-CDECO-2011-0459.pdf|
+|CDECO Nº 164/23               |Reconocimiento de asignaturas **optativas** de LA 2003 y LE 2003 para la carrera CP 2019|https://bo.unsa.edu.ar/cdeco/R2023/R-CDECO-2023-0164.pdf|
+|CDECO Nº 649/24               |Régimen de reconocimiento de actividades curriculares **optativas** de CP 2019, LA 2022 y LE 2022|https://bo.unsa.edu.ar/cdeco/R2024/R-CDECO-2024-0649.pdf|
+|CDECO Nº 18/25                |Régimen de reconocimiento de **asignaturas** aprobadas en planes de estudio 1985.|https://bo.unsa.edu.ar/cdeco/R2025/R-CDECO-2025-0018.pdf|
+|CDECO Nº 310/25               |Régimen de reconocimiento de asignaturas **optativas** entre las carreras de CP 2019, LA 2022 y LE 2022.| https://bo.unsa.edu.ar/cdeco/R2025/R-CDECO-2025-0310.pdf|
+|CDECO Nº 203/20               |Régimen de equivalencias de **asignaturas** de CP 2019 para LA 2003 y LE 2003|https://bo.unsa.edu.ar/cdeco/R2020/R-CDECO-2020-0203.pdf|
+|CDECO Nº 272/23               |Régimen de equivalencias de **asignaturas** de LE 2022 para CP 2019|https://bo.unsa.edu.ar/cdeco/R2023/R-CDECO-2023-0272.pdf|
+|CDECO Nº 509/23               |Régimen de equivalencias de **asignaturas** de LA 2022 para CP 2019|https://bo.unsa.edu.ar/cdeco/R2023/R-CDECO-2023-0509.pdf|
 *Agrega aquí tantas filas como documentos tenga tu repositorio.*
 
 ## Cómo usar este repositorio
