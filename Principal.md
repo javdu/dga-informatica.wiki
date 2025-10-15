@@ -10,11 +10,11 @@ Su objetivo principal es servir como fuente de referencia, consulta y base para 
 
 ## Contenido
 
-A continuación se listan las resoluciones/documentos incluidos:
+A continuación se listan las resoluciones incluidos:
 
-| Nombre/Resolución            | Descripción breve                                      |
-|------------------------------|-------------------------------------------------------|
-| Resolución 1                 | Explica cómo resolver [problema 1].                   |
+| Nombre/Resolución            | Descripción breve                                                            | URL                  |
+|------------------------------|------------------------------------------------------------------------------|----------------------|
+|CDECO Nº 18/25                | Régimen de Reconocimiento de asignaturas aprobadas en planes de estudio 1985.|https://bo.unsa.edu.ar/cdeco/R2025/R-CDECO-2025-0018.pdf|
 | Resolución 2                 | Aborda la solución para [problema 2].                 |
 | Documento de buenas prácticas| Recomendaciones generales para el desarrollo.         |
 | ...                          | ...                                                   |
