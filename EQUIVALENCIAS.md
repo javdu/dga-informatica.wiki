@@ -33,43 +33,43 @@ A continuación se listan las resoluciones incluidos:
 |CDECO Nº 248/25               |Reconocimiento total de asignatura Matematica I de CPN, LAMSE y LAMSP 1985 por la asignatura MAtematica II de las carreras LA 2022 y LE 2022.| https://bo.unsa.edu.ar/cdeco/R2025/R-CDECO-2025-0248.pdf|
 |CDECO Nº 310/25               |Régimen de reconocimiento de asignaturas **optativas** entre las carreras de CP 2019, LA 2022 y LE 2022.| https://bo.unsa.edu.ar/cdeco/R2025/R-CDECO-2025-0310.pdf|
 
-# Resoluciones para CP 2019
+### Resoluciones para CP 2019
 
 | Nº Resolución            | Descripción breve                                                            | URL                  |
 |------------------------------|------------------------------------------------------------------------------|----------------------|
 |CS Nº 440/18               |Régimen de equivalencias de **asignaturas** de CPN, LA y LE 2003 para CP 2019 Y Régimen de correlatividades de CP 2019 |https://bo.unsa.edu.ar/cs/R2018/R-CS-2018-0440.pdf|
 
-# Resoluciones para CPN 2003
+### Resoluciones para CPN 2003
 
 | Nº Resolución            | Descripción breve                                                            | URL                  |
 |------------------------------|------------------------------------------------------------------------------|----------------------|
 |CS Nº 440/18               |Régimen de equivalencias de **asignaturas** de CPN, LA y LE 2003 para CP 2019 Y Régimen de correlatividades de CP 2019 |https://bo.unsa.edu.ar/cs/R2018/R-CS-2018-0440.pdf|
 
-# Resoluciones para LA 2022
+### Resoluciones para LA 2022
 
 | Nº Resolución            | Descripción breve                                                            | URL                  |
 |------------------------------|------------------------------------------------------------------------------|----------------------|
 |CS Nº 440/18               |Régimen de equivalencias de **asignaturas** de CPN, LA y LE 2003 para CP 2019 Y Régimen de correlatividades de CP 2019 |https://bo.unsa.edu.ar/cs/R2018/R-CS-2018-0440.pdf|
 
-# Resoluciones para LA 2003
+### Resoluciones para LA 2003
 
 | Nº Resolución            | Descripción breve                                                            | URL                  |
 |------------------------------|------------------------------------------------------------------------------|----------------------|
 |CS Nº 440/18               |Régimen de equivalencias de **asignaturas** de CPN, LA y LE 2003 para CP 2019 Y Régimen de correlatividades de CP 2019 |https://bo.unsa.edu.ar/cs/R2018/R-CS-2018-0440.pdf|
 
-# Resoluciones para LE 2022
+### Resoluciones para LE 2022
 
 | Nº Resolución            | Descripción breve                                                            | URL                  |
 |------------------------------|------------------------------------------------------------------------------|----------------------|
 |CS Nº 440/18               |Régimen de equivalencias de **asignaturas** de CPN, LA y LE 2003 para CP 2019 Y Régimen de correlatividades de CP 2019 |https://bo.unsa.edu.ar/cs/R2018/R-CS-2018-0440.pdf|
 
-# Resoluciones para LE 2003
+### Resoluciones para LE 2003
 
 | Nº Resolución            | Descripción breve                                                            | URL                  |
 |------------------------------|------------------------------------------------------------------------------|----------------------|
 |CS Nº 440/18               |Régimen de equivalencias de **asignaturas** de CPN, LA y LE 2003 para CP 2019 Y Régimen de correlatividades de CP 2019 |https://bo.unsa.edu.ar/cs/R2018/R-CS-2018-0440.pdf|
 
-# Resoluciones para TSAyGU
+### Resoluciones para TSAyGU
 
 | Nº Resolución            | Descripción breve                                                            | URL                  |
 |------------------------------|------------------------------------------------------------------------------|----------------------|
