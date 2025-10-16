@@ -30,6 +30,7 @@ A continuación se listan las resoluciones incluidos:
 |CDECO Nº 649/24               |Régimen de reconocimiento de actividades curriculares **optativas** de CP 2019, LA 2022 y LE 2022|https://bo.unsa.edu.ar/cdeco/R2024/R-CDECO-2024-0649.pdf|
 |CDECO Nº 18/25                |Régimen de reconocimiento de **asignaturas** aprobadas en planes de estudio 1985.|https://bo.unsa.edu.ar/cdeco/R2025/R-CDECO-2025-0018.pdf|
 |CDECO Nº 207/25                |Régimen de reconocimiento de **asignaturas** aprobadas en planes de estudio 1973 a CP 2019 LA y LE 2022.|https://bo.unsa.edu.ar/cdeco/R2025/R-CDECO-2025-0207.pdf|
+|CDECO Nº 248/25               |Reconocimiento total de asignatura Matematica I de CPN, LAMSE y LAMSP 1985 por la asignatura MAtematica II de las carreras LA 2022 y LE 2022.| https://bo.unsa.edu.ar/cdeco/R2025/R-CDECO-2025-0248.pdf|
 |CDECO Nº 310/25               |Régimen de reconocimiento de asignaturas **optativas** entre las carreras de CP 2019, LA 2022 y LE 2022.| https://bo.unsa.edu.ar/cdeco/R2025/R-CDECO-2025-0310.pdf|
 
 ## Cómo usar este repositorio
