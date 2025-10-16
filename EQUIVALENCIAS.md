@@ -16,7 +16,6 @@ A continuación se listan las resoluciones incluidos:
 |------------------------------|------------------------------------------------------------------------------|----------------------|
 |CDECO Nº 777/09               |Régimen de reconocimiento de materias **optativas** de CPN, LA y LE planes de estudios 1985 y 2003|https://bo.unsa.edu.ar/cdeco/R2009/R-CDECO-2009-0777.pdf|
 |CDECO Nº 459/11               |Régimen de reconocimiento de **asignaturas** entre las carreras de CPN. LA y LE, planes de estudios 2003|https://bo.unsa.edu.ar/cdeco/R2011/R-CDECO-2011-0459.pdf|
-|CS Nº 440/18               |Régimen de equivalencias de **asignaturas** de CPN, LA y LE 2003 para CP 2019 Y Régimen de correlatividades de CP 2019 |https://bo.unsa.edu.ar/cs/R2018/R-CS-2018-0440.pdf|
 |CDECO Nº 203/20               |Régimen de equivalencias de **asignaturas** de CP 2019 para LA 2003 y LE 2003|https://bo.unsa.edu.ar/cdeco/R2020/R-CDECO-2020-0203.pdf|
 |CS Nº 334/21               |Régimen de correlatividades de LA 2022|https://bo.unsa.edu.ar/cs/R2021/R-CS-2021-0334.PDF|
 |CS Nº 335/21               |Régimen de equivalencias de **asignaturas** de CPN, LA Y LE 2003 Y CP 2019 para LA 2022|https://bo.unsa.edu.ar/cs/R2021/R-CS-2021-0335.PDF|
@@ -33,6 +32,48 @@ A continuación se listan las resoluciones incluidos:
 |CDECO Nº 207/25                |Régimen de reconocimiento de **asignaturas** aprobadas en planes de estudio 1973 a CP 2019 LA y LE 2022.|https://bo.unsa.edu.ar/cdeco/R2025/R-CDECO-2025-0207.pdf|
 |CDECO Nº 248/25               |Reconocimiento total de asignatura Matematica I de CPN, LAMSE y LAMSP 1985 por la asignatura MAtematica II de las carreras LA 2022 y LE 2022.| https://bo.unsa.edu.ar/cdeco/R2025/R-CDECO-2025-0248.pdf|
 |CDECO Nº 310/25               |Régimen de reconocimiento de asignaturas **optativas** entre las carreras de CP 2019, LA 2022 y LE 2022.| https://bo.unsa.edu.ar/cdeco/R2025/R-CDECO-2025-0310.pdf|
+
+# Resoluciones para CP 2019
+
+| Nº Resolución            | Descripción breve                                                            | URL                  |
+|------------------------------|------------------------------------------------------------------------------|----------------------|
+|CS Nº 440/18               |Régimen de equivalencias de **asignaturas** de CPN, LA y LE 2003 para CP 2019 Y Régimen de correlatividades de CP 2019 |https://bo.unsa.edu.ar/cs/R2018/R-CS-2018-0440.pdf|
+
+# Resoluciones para CPN 2003
+
+| Nº Resolución            | Descripción breve                                                            | URL                  |
+|------------------------------|------------------------------------------------------------------------------|----------------------|
+|CS Nº 440/18               |Régimen de equivalencias de **asignaturas** de CPN, LA y LE 2003 para CP 2019 Y Régimen de correlatividades de CP 2019 |https://bo.unsa.edu.ar/cs/R2018/R-CS-2018-0440.pdf|
+
+# Resoluciones para LA 2022
+
+| Nº Resolución            | Descripción breve                                                            | URL                  |
+|------------------------------|------------------------------------------------------------------------------|----------------------|
+|CS Nº 440/18               |Régimen de equivalencias de **asignaturas** de CPN, LA y LE 2003 para CP 2019 Y Régimen de correlatividades de CP 2019 |https://bo.unsa.edu.ar/cs/R2018/R-CS-2018-0440.pdf|
+
+# Resoluciones para LA 2003
+
+| Nº Resolución            | Descripción breve                                                            | URL                  |
+|------------------------------|------------------------------------------------------------------------------|----------------------|
+|CS Nº 440/18               |Régimen de equivalencias de **asignaturas** de CPN, LA y LE 2003 para CP 2019 Y Régimen de correlatividades de CP 2019 |https://bo.unsa.edu.ar/cs/R2018/R-CS-2018-0440.pdf|
+
+# Resoluciones para LE 2022
+
+| Nº Resolución            | Descripción breve                                                            | URL                  |
+|------------------------------|------------------------------------------------------------------------------|----------------------|
+|CS Nº 440/18               |Régimen de equivalencias de **asignaturas** de CPN, LA y LE 2003 para CP 2019 Y Régimen de correlatividades de CP 2019 |https://bo.unsa.edu.ar/cs/R2018/R-CS-2018-0440.pdf|
+
+# Resoluciones para LE 2003
+
+| Nº Resolución            | Descripción breve                                                            | URL                  |
+|------------------------------|------------------------------------------------------------------------------|----------------------|
+|CS Nº 440/18               |Régimen de equivalencias de **asignaturas** de CPN, LA y LE 2003 para CP 2019 Y Régimen de correlatividades de CP 2019 |https://bo.unsa.edu.ar/cs/R2018/R-CS-2018-0440.pdf|
+
+# Resoluciones para TSAyGU
+
+| Nº Resolución            | Descripción breve                                                            | URL                  |
+|------------------------------|------------------------------------------------------------------------------|----------------------|
+|CS Nº 440/18               |Régimen de equivalencias de **asignaturas** de CPN, LA y LE 2003 para CP 2019 Y Régimen de correlatividades de CP 2019 |https://bo.unsa.edu.ar/cs/R2018/R-CS-2018-0440.pdf|
 
 ## Cómo usar este repositorio
 
