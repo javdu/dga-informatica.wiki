@@ -17,6 +17,7 @@ A continuación se listan las resoluciones incluidos:
 |CDECO Nº 777/09               |Régimen de reconocimiento de materias **optativas** de CPN, LA y LE planes de estudios 1985 y 2003|https://bo.unsa.edu.ar/cdeco/R2009/R-CDECO-2009-0777.pdf|
 |CDECO Nº 459/11               |Régimen de reconocimiento de **asignaturas** entre las carreras de CPN. LA y LE, planes de estudios 2003|https://bo.unsa.edu.ar/cdeco/R2011/R-CDECO-2011-0459.pdf|
 |CDECO Nº 203/20               |Régimen de equivalencias de **asignaturas** de CP 2019 para LA 2003 y LE 2003|https://bo.unsa.edu.ar/cdeco/R2020/R-CDECO-2020-0203.pdf|
+|CDECO Nº 329/21               |Régimen de equivalencias de **asignaturas** de CPN 2003 para CP2019, LA 2003 para La 2022 y LE 2003 para LE 2022|https://bo.unsa.edu.ar/cdeco/R2021/R-CDECO-2021-0329.pdf|
 |CDECO Nº 378/21               |Régimen de equivalencias de **asignaturas** de Plan 1985 para CP 2019|https://bo.unsa.edu.ar/cdeco/R2021/R-CDECO-2021-0378.pdf|
 |CDECO Nº 915/22              |Reconocimiento total de la asignatura **optativa** (Desarrollo Sustentable y Balance Social) de CPN 2003 para Seminario de Responsabilidad Social CP 2019.|https://bo.unsa.edu.ar/deco/R2022/R-DECO-2022-0915.pdf|
 |CDECO Nº 164/23               |Reconocimiento de asignaturas **optativas** de LA 2003 y LE 2003 para la carrera CP 2019|https://bo.unsa.edu.ar/cdeco/R2023/R-CDECO-2023-0164.pdf|
