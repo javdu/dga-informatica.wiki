@@ -8,7 +8,7 @@ Este espacio fue creado con el propósito de brindar apoyo y orientación al per
 
 Su objetivo principal es servir como fuente de referencia, consulta y base para el desarrollo de proyectos de programación relacionados.
 
-## Contenido
+## Resoluciones varias que fueron saliendo conforme surgen requerimientos
 
 A continuación se listan las resoluciones incluidos:
 
@@ -33,7 +33,7 @@ A continuación se listan las resoluciones incluidos:
 |CDECO Nº 248/25               |Reconocimiento total de asignatura Matemática I de CPN, LAMSE y LAMSP 1985 por la asignatura Matemática II de las carreras LA 2022 y LE 2022.| https://bo.unsa.edu.ar/cdeco/R2025/R-CDECO-2025-0248.pdf|
 |CDECO Nº 310/25               |Régimen de reconocimiento de asignaturas **optativas** entre las carreras de CP 2019, LA 2022 y LE 2022.| https://bo.unsa.edu.ar/cdeco/R2025/R-CDECO-2025-0310.pdf|
 
-### Resoluciones para CP 2019
+## Resoluciones para CP 2019
 
 | Nº Resolución            | Descripción breve                                                            | URL                  |
 |------------------------------|------------------------------------------------------------------------------|----------------------|
@@ -42,14 +42,14 @@ A continuación se listan las resoluciones incluidos:
 |CDECO Nº 20/20               |Plan de Transición entre los planes de estudios 2003 y CP 2019|https://bo.unsa.edu.ar/cdeco/R2020/R-CDECO-2020-0020.pdf|
 |CDECO Nº 378/21               |Régimen de equivalencias de **asignaturas** de Plan 1985 para CP 2019|https://bo.unsa.edu.ar/cdeco/R2021/R-CDECO-2021-0378.pdf|
 
-### Resoluciones para CPN 2003
+## Resoluciones para CPN 2003
 
 | Nº Resolución            | Descripción breve                                                            | URL                  |
 |------------------------------|------------------------------------------------------------------------------|----------------------|
 |CS Nº 321/03               |Plan de Estudios y régimen de acreditación de CPN 2003 |https://bo.unsa.edu.ar/cs/R2003/R-CS-2003-0321.pdf|
 |CS Nº 588/17               |Texto Ordenado|https://bo.unsa.edu.ar/cs/R2017/R-CS-2017-0588.pdf|
 
-### Resoluciones para LA 2022
+## Resoluciones para LA 2022
 
 | Nº Resolución            | Descripción breve                                                            | URL                  |
 |------------------------------|------------------------------------------------------------------------------|----------------------|
@@ -58,14 +58,14 @@ A continuación se listan las resoluciones incluidos:
 |CS Nº 335/21               |Régimen de equivalencias de **asignaturas** de CPN, LA Y LE 2003 Y CP 2019 para LA 2022|https://bo.unsa.edu.ar/cs/R2021/R-CS-2021-0335.PDF|
 |CS Nº 329/21               |Plan de Transición entre los planes de estudios 2003 y LA 2022. Régimen de equivalencias de **asignaturas** de CPN 2003, LA 2003, LE 2003 Y CP 2019 para LA 2022|https://bo.unsa.edu.ar/cdeco/R2021/R-CDECO-2021-0329.pdf|
 
-### Resoluciones para LA 2003
+## Resoluciones para LA 2003
 
 | Nº Resolución            | Descripción breve                                                            | URL                  |
 |------------------------------|------------------------------------------------------------------------------|----------------------|
 |CS Nº 322/03               |Plan de Estudios y régimen de acreditación de LA 2003|https://bo.unsa.edu.ar/cs/R2003/R-CS-2003-0322.pdf|
 |CDECO Nº 203/20               |Régimen de equivalencias de **asignaturas** de CP 2019 para LA 2003 y LE 2003|https://bo.unsa.edu.ar/cdeco/R2020/R-CDECO-2020-0203.pdf|
 
-### Resoluciones para LE 2022
+## Resoluciones para LE 2022
 
 | Nº Resolución            | Descripción breve                                                            | URL                  |
 |------------------------------|------------------------------------------------------------------------------|----------------------|
@@ -73,14 +73,14 @@ A continuación se listan las resoluciones incluidos:
 |CS Nº 338/21               |Régimen de correlatividades de LE 2022|https://bo.unsa.edu.ar/cs/R2021/R-CS-2021-0338.PDF|
 |CS Nº 339/21               |Plan de Transición entre los planes de estudios 2003 y LE 2022. Régimen de equivalencias de **asignaturas** de CPN, LA Y LE 2003 Y CP 2019 para LE 2022|https://bo.unsa.edu.ar/cs/R2021/R-CS-2021-0339.PDF|
 
-### Resoluciones para LE 2003
+## Resoluciones para LE 2003
 
 | Nº Resolución            | Descripción breve                                                            | URL                  |
 |------------------------------|------------------------------------------------------------------------------|----------------------|
 |CS Nº 320/03               |Plan de Estudios y régimen de acreditación de LE 2003 |https://bo.unsa.edu.ar/cs/R2003/R-CS-2003-0320.pdf|
 |CDECO Nº 203/20               |Régimen de equivalencias de **asignaturas** de CP 2019 para LA 2003 y LE 2003|https://bo.unsa.edu.ar/cdeco/R2020/R-CDECO-2020-0203.pdf|
 
-### Resoluciones para TSAyGU
+## Resoluciones para TSAyGU
 
 | Nº Resolución            | Descripción breve                                                            | URL                  |
 |------------------------------|------------------------------------------------------------------------------|----------------------|
