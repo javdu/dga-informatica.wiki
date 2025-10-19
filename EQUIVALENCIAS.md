@@ -55,6 +55,7 @@ A continuación se listan las resoluciones incluidos:
 |CS Nº 333/21               |Plan de Estudios y regimen de acreditación de LA 2022 |https://bo.unsa.edu.ar/cs/R2021/R-CS-2021-0333.PDF|
 |CS Nº 334/21               |Régimen de correlatividades de LA 2022|https://bo.unsa.edu.ar/cs/R2021/R-CS-2021-0334.PDF|
 |CS Nº 335/21               |Régimen de equivalencias de **asignaturas** de CPN, LA Y LE 2003 Y CP 2019 para LA 2022|https://bo.unsa.edu.ar/cs/R2021/R-CS-2021-0335.PDF|
+|CS Nº 329/21               |Plan de Transicion entre los planes de estudios 2003 y LA 2022. Régimen de equivalencias de **asignaturas** de CPN 2003, LA 2003, LE 2003 Y CP 2019 para LA 2022|https://bo.unsa.edu.ar/cdeco/R2021/R-CDECO-2021-0329.pdf|
 
 ### Resoluciones para LA 2003
 
