@@ -1,4 +1,4 @@
-# 🏛 Dirección de Informativa - Dirección General de Alumnos  
+# 🏛 Dirección de Informática - Dirección General de Alumnos  
 ### Facultad de Ciencias Económicas, Jurídicas y Sociales - UNSa
 
 Bienvenido al **repositorio de resoluciones y documentación general del área**.  
