@@ -117,39 +117,3 @@ Su objetivo principal es servir como fuente de referencia, consulta y base para 
 | CS Nº 240/07 | Plan de Estudios y régimen de acreditación TSAyGU | [Documento](https://bo.unsa.edu.ar/cs/R2007/R-CS-2007-0240.pdf) |
 
 </details>
-
----
-
-## Cómo usar este repositorio
-
-1. Navega por las carpetas y archivos para encontrar la resolución de tu interés.  
-2. Lee la documentación asociada a cada resolución para comprender su contexto y aplicación.  
-3. Utiliza estos documentos como base o inspiración para tus proyectos de programación.
-
----
-
-## Ideas para futuros proyectos
-
-- Automatizar la aplicación de resoluciones mediante scripts.  
-- Desarrollar una API que exponga las resoluciones como servicio.  
-- Crear una interfaz web para consultar y buscar resoluciones.  
-- Integrar resoluciones en un pipeline de CI/CD.  
-- [Agrega tus propias ideas...]
-
----
-
-## Contribuciones
-
-¿Quieres contribuir? ¡Eres bienvenido!  
-
-- Proponer nuevas resoluciones o mejoras.  
-- Corregir errores o actualizar la documentación.  
-- Sugerir ideas para nuevos proyectos.
-
-Para contribuir, abre un Pull Request o crea una Issue.
-
----
-
-## Licencia
-
-[Indica aquí la licencia de tu proyecto, por ejemplo MIT, Apache 2.0, etc.]
