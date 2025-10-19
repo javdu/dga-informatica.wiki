@@ -12,29 +12,6 @@ Su objetivo principal es servir como fuente de referencia, consulta y base para 
 
 ---
 
-# 📑 Índice de Contenidos
-
-## Descripción y Propósito
-- [Descripción General](#descripción-general)
-- [Cómo usar este repositorio](#cómo-usar-este-repositorio)
-- [Ideas para futuros proyectos](#ideas-para-futuros-proyectos)
-- [Contribuciones](#contribuciones)
-- [Licencia](#licencia)
-
-## Resoluciones Generales
-- [Resoluciones varias](#resoluciones-varias-que-fueron-surgiendo-conforme-los-requerimientos)
-
-## Resoluciones por Carrera
-- [CP 2019](#cp-2019)
-- [CPN 2003](#cpn-2003)
-- [LA 2022](#la-2022)
-- [LA 2003](#la-2003)
-- [LE 2022](#le-2022)
-- [LE 2003](#le-2003)
-- [TSAyGU](#tsaygu)
-
----
-
 ## Resoluciones varias que fueron surgiendo conforme los requerimientos
 
 <details>
