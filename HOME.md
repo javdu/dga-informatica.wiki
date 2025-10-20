@@ -15,10 +15,6 @@ Este espacio está diseñado para **brindar apoyo y orientación al personal del
 
 ---
 
-> 💡 Cada sección contiene tablas con las resoluciones, descripción breve y enlaces directos a los documentos oficiales.
-
----
-
 ## 💡 Ideas y Proyectos
 
 - Automatización de aplicación de resoluciones mediante scripts.  
