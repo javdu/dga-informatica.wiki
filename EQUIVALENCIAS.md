@@ -1,6 +1,4 @@
-# 🏛 DIRECCIÓN DE INFORMÁTICA- DGA - FACULTAD DE CIENCIAS ECONÓMICAS, JURÍDICAS Y SOCIALES - UNSa
-
-Repositorio de resoluciones y documentación general del área.
+Repositorio de resoluciones y documentación general que sirven como respaldo normativo para dar equivalencias.
 
 ---
 
