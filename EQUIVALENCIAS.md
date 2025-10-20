@@ -12,6 +12,10 @@ Su objetivo principal es servir como fuente de referencia, consulta y base para 
 
 ---
 
+> 💡 Cada sección contiene tablas con las resoluciones, descripción breve y enlaces directos a los documentos oficiales.
+
+---
+
 ## Resoluciones varias que fueron surgiendo conforme los requerimientos
 
 <details>
