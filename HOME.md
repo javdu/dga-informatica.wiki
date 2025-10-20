@@ -15,18 +15,6 @@ Este espacio está diseñado para **brindar apoyo y orientación al personal del
 
 ---
 
-## 📂 Contenido Principal
-
-- [Resoluciones Generales](resoluciones-generales)  
-- [Resoluciones por Carrera](resoluciones-por-carrera)  
-  - CP 2019  
-  - CPN 2003  
-  - LA 2022  
-  - LA 2003  
-  - LE 2022  
-  - LE 2003  
-  - TSAyGU  
-
 > 💡 Cada sección contiene tablas con las resoluciones, descripción breve y enlaces directos a los documentos oficiales.
 
 ---
