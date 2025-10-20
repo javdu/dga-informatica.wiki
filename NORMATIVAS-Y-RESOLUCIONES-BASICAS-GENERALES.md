@@ -1,6 +1,4 @@
-# 📚 Normativa y Resoluciones - Universidad Nacional de Salta
-
-Este repositorio/Wiki recopila resoluciones, leyes y reglamentos aplicables a la gestión académica y administrativa. Cada sección incluye enlaces a los documentos originales para referencia.
+Se recopila resoluciones, leyes y reglamentos mas importantes, aplicables a la gestión académica y administrativa. Cada sección incluye enlaces a los documentos originales para referencia.
 
 ---
 
