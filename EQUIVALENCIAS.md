@@ -65,7 +65,6 @@ Repositorio de resoluciones y documentación general que sirven como respaldo no
 
 | Nº Resolución | Descripción breve | URL |
 |---------------|-----------------|-----|
-| CS Nº 332/21 | TEXTO ORDENADO del Plan de Estudios 2003 de la carrera de Licenciatura en Administración | [Documento](https://bo.unsa.edu.ar/cs/R2021/R-CS-2021-0332.PDF) |
 | CS Nº 333/21 | Plan de Estudios y régimen de acreditación LA 2022 | [Documento](https://bo.unsa.edu.ar/cs/R2021/R-CS-2021-0333.PDF) |
 | CS Nº 334/21 | Régimen de correlatividades LA 2022 | [Documento](https://bo.unsa.edu.ar/cs/R2021/R-CS-2021-0334.PDF) |
 | CS Nº 335/21 | Equivalencias CPN, LA y LE 2003 y CP 2019 para LA 2022 | [Documento](https://bo.unsa.edu.ar/cs/R2021/R-CS-2021-0335.PDF) |
@@ -78,6 +77,7 @@ Repositorio de resoluciones y documentación general que sirven como respaldo no
 
 | Nº Resolución | Descripción breve | URL |
 |---------------|-----------------|-----|
+| CS Nº 332/21 | TEXTO ORDENADO del Plan de Estudios 2003 de la carrera de Licenciatura en Administración | [Documento](https://bo.unsa.edu.ar/cs/R2021/R-CS-2021-0332.PDF) |
 | CS Nº 322/03 | Plan de Estudios y régimen de acreditación LA 2003 | [Documento](https://bo.unsa.edu.ar/cs/R2003/R-CS-2003-0322.pdf) |
 | CDECO Nº 203/20 | Equivalencias CP 2019 para LA 2003 y LE 2003 | [Documento](https://bo.unsa.edu.ar/cdeco/R2020/R-CDECO-2020-0203.pdf) |
 
