@@ -99,6 +99,7 @@ Repositorio de resoluciones y documentación general que sirven como respaldo no
 
 | Nº Resolución | Descripción breve | URL |
 |---------------|-----------------|-----|
+| CDECO Nº 336/21 | TEXTO ORDENADO del Plan de Estudios 2003 de la carrera de Licenciatura en Economía | [Documento](https://bo.unsa.edu.ar/cs/R2021/R-CS-2021-0336.PDF) |
 | CS Nº 320/03 | Plan de Estudios y régimen de acreditación LE 2003 | [Documento](https://bo.unsa.edu.ar/cs/R2003/R-CS-2003-0320.pdf) |
 | CDECO Nº 203/20 | Equivalencias CP 2019 para LA 2003 y LE 2003 | [Documento](https://bo.unsa.edu.ar/cdeco/R2020/R-CDECO-2020-0203.pdf) |
 
