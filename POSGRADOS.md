@@ -10,3 +10,12 @@ Repositorio de resoluciones y documentación general que sirven como respaldo no
 | CONEAU N° 3339/17 APN ME|  | [Documento]() |
 
 </details>
+<details>
+<summary>ESPECIALIZACIÓN EN ADMINISTRACIÓN Y GERENCIA FINANCIERA PÚBLICAS</summary>
+
+| Nº Resolución | Descripción breve | URL |
+|---------------|-----------------|-----|
+| CS Nº 347/16 | TEXTO ORDENADO DEL PLAN DE ESTUDIOS DE LA CARRERA DE POSGRADO "ESPECIALIZACIÓN EN ADMINISTRACIÓN Y GERENCIA FINANCIERA
+PÚBLICAS". | [Documento](https://bo.unsa.edu.ar/cs/R2016/R-CS-2016-0347.pdf) |
+
+</details>
