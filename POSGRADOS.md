@@ -19,3 +19,11 @@ Repositorio de resoluciones y documentación general que sirven como respaldo no
 PÚBLICAS". | [Documento](https://bo.unsa.edu.ar/cs/R2016/R-CS-2016-0347.pdf) |
 
 </details>
+<details>
+<summary>PROFESORADO EN CIENTAS JURÍDICAS - CICLO DE PROFESORADO</summary>
+
+| Nº Resolución | Descripción breve | URL |
+|---------------|-----------------|-----|
+| CS Nº 304/2000 | Plan de Estudios de las Carreras de PROFESORADO EN CIENCIAS ECONÓMICAS y PROFESORADO EN CIENCIAS JURÍDICAS que se dictan en la FACULTAD DE CIENCIAS ECONÓMICAS, JURÍDICAS Y SOCIALES, el que será identificado como "PLAN DE ESTUDIOS 1996". | [Documento](https://bo.unsa.edu.ar/cs/R2000/R-CS-2000-0304.pdf) |
+
+</details>
