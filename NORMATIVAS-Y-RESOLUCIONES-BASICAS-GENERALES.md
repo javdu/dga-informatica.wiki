@@ -47,6 +47,9 @@ Se recopila resoluciones, leyes y reglamentos mas importantes, aplicables a la g
 - **Ley de protección de datos personales 25326**  
   [Texto completo](https://servicios.infoleg.gob.ar/infolegInternet/anexos/60000-64999/64790/texact.htm)
 
+- **Reglamento para la emisión, encuadernación y numeración (libros) de las actas de exámenes finales y de promoción y registro de notas de exámenes finales**  
+  [Texto completo](https://bo.unsa.edu.ar/cdeco/R2025/R-CDECO-2025-0042.pdf)
+
 </details>
 
 ---
