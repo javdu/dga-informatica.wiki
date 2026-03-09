@@ -88,7 +88,7 @@ Repositorio de resoluciones y documentación general que sirven como respaldo no
 
 | Nº Resolución | Descripción breve | URL |
 |---------------|-----------------|-----|
-| CS Nº 337/21 | Plan de Estudios y régimen de acreditación LE 2022 | [Documento](https://bo.unsa.edu.ar/cs/R2021/R-CS-2021-0333.PDF) |
+| CS Nº 337/21 | Plan de Estudios y régimen de acreditación LE 2022 | [Documento](https://bo.unsa.edu.ar/cs/R2021/R-CS-2021-0337.PDF) |
 | CS Nº 338/21 | Régimen de correlatividades LE 2022 | [Documento](https://bo.unsa.edu.ar/cs/R2021/R-CS-2021-0338.PDF) |
 | CS Nº 339/21 | Transición planes 2003 y equivalencias CPN, LA, LE 2003 y CP 2019 para LE 2022 | [Documento](https://bo.unsa.edu.ar/cs/R2021/R-CS-2021-0339.PDF) |
 
