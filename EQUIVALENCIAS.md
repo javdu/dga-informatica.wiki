@@ -47,7 +47,7 @@ Repositorio de resoluciones y documentación general que sirven como respaldo no
 | CS Nº 440/18 | Régimen de equivalencias de asignaturas CPN, LA y LE 2003 y correlatividades CP 2019 | [Documento](https://bo.unsa.edu.ar/cs/R2018/R-CS-2018-0440.pdf) |
 | CDECO Nº 20/20 | Plan de transición entre planes 2003 y CP 2019 | [Documento](https://bo.unsa.edu.ar/cdeco/R2020/R-CDECO-2020-0020.pdf) |
 | CDECO Nº 378/21 | Régimen de equivalencias de **asignaturas** Plan 1985 para CP 2019 | [Documento](https://bo.unsa.edu.ar/cdeco/R2021/R-CDECO-2021-0378.pdf) |
-| CDECO Nº 378/21 | Reglamento para la Practica Profesional Supervisada para CP 2019 | [Documento](https://bo.unsa.edu.ar/cdeco/R2020/R-CDECO-2020-0057.pdf) |
+| CDECO Nº 57/20| Reglamento para la Practica Profesional Supervisada para CP 2019 | [Documento](https://bo.unsa.edu.ar/cdeco/R2020/R-CDECO-2020-0057.pdf) |
 
 </details>
 
