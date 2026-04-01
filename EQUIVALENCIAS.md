@@ -21,7 +21,7 @@ Repositorio de resoluciones y documentación general que sirven como respaldo no
 | CDECO Nº 915/22 | Reconocimiento total de asignatura **optativa** (Desarrollo Sustentable y Balance Social) de CPN 2003 para Seminario de Responsabilidad Social CP 2019 | [Documento](https://bo.unsa.edu.ar/deco/R2022/R-DECO-2022-0915.pdf) |
 | CDECO Nº 164/23 | Reconocimiento de asignaturas **optativas** de LA 2003 y LE 2003 para CP 2019 | [Documento](https://bo.unsa.edu.ar/cdeco/R2023/R-CDECO-2023-0164.pdf) |
 | CDECO Nº 272/23 | Régimen de equivalencias de **asignaturas** de LE 2022 para CP 2019 | [Documento](https://bo.unsa.edu.ar/cdeco/R2023/R-CDECO-2023-0272.pdf) |
-| CDECO Nº 509/23 | Régimen de equivalencias recíproco de **asignaturas** de LA 2022 y LE 2022 | [Documento](https://bo.unsa.edu.ar/cdeco/R2023/R-CDECO-2023-0509.pdf) |
+| CDECO Nº 509/23 | Régimen de equivalencias de **asignaturas** de LA 2022 para CP 2019 | [Documento](https://bo.unsa.edu.ar/cdeco/R2023/R-CDECO-2023-0509.pdf) |
 | CDECO Nº 214/24 | Régimen de equivalencias de **asignaturas** entre LA 2022 y LE 2022 | [Documento](https://bo.unsa.edu.ar/cdeco/R2024/R-CDECO-2024-0214.pdf) |
 | CDECO Nº 215/24 | Régimen de equivalencias de **asignaturas** entre LA 2022 y LE 2022 | [Documento](https://bo.unsa.edu.ar/cdeco/R2024/R-CDECO-2024-0215.pdf) |
 | CDECO Nº 447/24 | Reconocimiento total de **asignaturas** Derecho de Empresas en Crisis LA 2022 por Derecho Concursal CP 2019 | [Documento](https://bo.unsa.edu.ar/cdeco/R2024/R-CDECO-2024-0447.pdf) |
