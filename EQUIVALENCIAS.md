@@ -31,6 +31,7 @@ Repositorio de resoluciones y documentación general que sirven como respaldo no
 | CDECO Nº 207/25 | Reconocimiento de **asignaturas** aprobadas planes 1973 a CP 2019, LA y LE 2022 | [Documento](https://bo.unsa.edu.ar/cdeco/R2025/R-CDECO-2025-0207.pdf) |
 | CDECO Nº 248/25 | Reconocimiento total Matemática I CPN, LAMSE y LAMSP 1985 por Matemática II LA 2022 y LE 2022 | [Documento](https://bo.unsa.edu.ar/cdeco/R2025/R-CDECO-2025-0248.pdf) |
 | CDECO Nº 310/25 | Reconocimiento de asignaturas **optativas** CP 2019, LA 2022 y LE 2022 | [Documento](https://bo.unsa.edu.ar/cdeco/R2025/R-CDECO-2025-0310.pdf) |
+| CDECO Nº 0069/26 | Reconocimiento total de asignatura **Optativa** (Balance Social) LA 2003 para Seminario de Responsabilidad Social LA 2022 | [Documento](https://bo.unsa.edu.ar/deco/R2026/R-DECO-2026-0069.pdf) |
 
 </details>
 
