@@ -123,6 +123,6 @@ Repositorio de resoluciones y documentación general que sirven como respaldo no
 |---------------|-----------------|-----|
 | CS Nº 067/25| **Plan de estudios** de la carrera TUA 2025 | [Documento](https://bo.unsa.edu.ar/cs/R2025/R-CS-2025-067.pdf) |
 | CDECO Nº 590/24| Régimen de **Correlatividades** de la carrera TUA 2025 | [Documento](https://bo.unsa.edu.ar/cdeco/R2024/R-CDECO-2024-0590.pdf) |
-| CDECO Nº 589/24| Régimen de **Equivalencias** de la carrera TUA 2025 | [Documento](https://bo.unsa.edu.ar/cdeco/R2024/R-CDECO-2024-0589.pdf) |
+| CDECO Nº 589/24| Régimen de **Equivalencias** de la carrera TUA 2025 (CP 2019, CPN 2003 -> Sede Salta y Sede Regional Tartagal, LA 2003, 2022 -> Sede Salta y Sede Sur Metan- Rosario de la Frontera) | [Documento](https://bo.unsa.edu.ar/cdeco/R2024/R-CDECO-2024-0589.pdf) |
 
 </details>
