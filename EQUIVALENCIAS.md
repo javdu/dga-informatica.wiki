@@ -115,3 +115,13 @@ Repositorio de resoluciones y documentación general que sirven como respaldo no
 | CS Nº 240/07 | Plan de Estudios y régimen de acreditación TSAyGU | [Documento](https://bo.unsa.edu.ar/cs/R2007/R-CS-2007-0240.pdf) |
 
 </details>
+
+<details>
+<summary>TUA</summary>
+
+| Nº Resolución | Descripción breve | URL |
+|---------------|-----------------|-----|
+| CDECO Nº 590/24| Régimen de **Correlatividades** de la carrera TUA | [Documento](https://bo.unsa.edu.ar/cdeco/R2024/R-CDECO-2024-0590.pdf) |
+| CDECO Nº 589/24| Régimen de **Equivalencias** de la carrera TUA | [Documento](https://bo.unsa.edu.ar/cdeco/R2024/R-CDECO-2024-0589.pdf) |
+
+</details>
