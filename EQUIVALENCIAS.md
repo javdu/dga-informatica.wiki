@@ -45,6 +45,7 @@ Repositorio de resoluciones y documentación general que sirven como respaldo no
 | Nº Resolución | Descripción breve | URL |
 |---------------|-----------------|-----|
 | CS Nº 439/18 | Plan de Estudios y régimen de acreditación CP 2019 | [Documento](https://bo.unsa.edu.ar/cs/R2018/R-CS-2018-0439.pdf) |
+| CS Nº 119/22 | Régimen de correlatividad CP 2019 | [Documento](https://bo.unsa.edu.ar/cs/R2022/R-CS-2022-0119.pdf) |
 | CS Nº 440/18 | Régimen de equivalencias de asignaturas CPN, LA y LE 2003 y correlatividades CP 2019 | [Documento](https://bo.unsa.edu.ar/cs/R2018/R-CS-2018-0440.pdf) |
 | CDECO Nº 20/20 | Plan de transición entre planes 2003 y CP 2019 | [Documento](https://bo.unsa.edu.ar/cdeco/R2020/R-CDECO-2020-0020.pdf) |
 | CDECO Nº 378/21 | Régimen de equivalencias de **asignaturas** Plan 1985 para CP 2019 | [Documento](https://bo.unsa.edu.ar/cdeco/R2021/R-CDECO-2021-0378.pdf) |
