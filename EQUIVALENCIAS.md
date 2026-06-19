@@ -136,6 +136,7 @@ Repositorio de resoluciones y documentación general que sirven como respaldo no
 |---------------|-----------------|-----|
 | CS Nº 188/2021| **Plan de estudios** de la carrera TUC 2021 | [Documento](https://bo.unsa.edu.ar/cs/R2021/R-CS-2021-0188.pdf) |
 | CDECO Nº 189/21| Régimen de **Correlatividades** de la carrera TUC 2021 | [Documento](https://bo.unsa.edu.ar/cs/R2021/R-CS-2021-0189.pdf) |
-| CDECO Nº 190/21| Régimen de **Equivalencias** de la carrera TUC 2021 (CP 2019, CPN 2003 -> Sede Salta y Sede Regional Tartagal, LA 2003, 2022 -> Sede Salta y Sede Sur Metan- Rosario de la Frontera) | [Documento](https://bo.unsa.edu.ar/cs/R2021/R-CS-2021-0190.pdf) |
+| CDECO Nº 190/21| Régimen de **Equivalencias** de la carrera TUC 2021 (CP 2019, CPN 2003 -> Sede Salta y Sede Regional Tartagal, LA 2003 -> Sede Salta y Sede Sur Metan- Rosario de la Frontera) | [Documento](https://bo.unsa.edu.ar/cs/R2021/R-CS-2021-0190.pdf) |
+
 
 </details>
