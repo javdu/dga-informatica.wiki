@@ -50,6 +50,9 @@ Se recopila resoluciones, leyes y reglamentos mas importantes, aplicables a la g
 - **Reglamento para la emisión, encuadernación y numeración (libros) de las actas de exámenes finales y de promoción y registro de notas de exámenes finales**  
   [Texto completo](https://bo.unsa.edu.ar/cdeco/R2025/R-CDECO-2025-0042.pdf)
 
+- **Reglamento de inscripción condicional a materias con régimen de promoción**  
+  [Texto completo](https://bo.unsa.edu.ar/cdeco/R2026/R-CDECO-2026-0313.pdf)
+
 </details>
 
 ---
