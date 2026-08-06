@@ -33,7 +33,7 @@ Repositorio de resoluciones y documentación general que sirven como respaldo no
 | CDECO Nº 310/25 | Reconocimiento de asignaturas **optativas** CP 2019, LA 2022 y LE 2022 | [Documento](https://bo.unsa.edu.ar/cdeco/R2025/R-CDECO-2025-0310.pdf) |
 | CDECO Nº 0069/26 | Reconocimiento total de asignatura **Optativa** (Balance Social) LA 2003 para Seminario de Responsabilidad Social LA 2022 | [Documento](https://bo.unsa.edu.ar/deco/R2026/R-DECO-2026-0069.pdf) |
 | CDECO Nº 278/24| Modifica equivalencia desde LA 2003 para LA 2022 de la materia Comercialización I, quedando unicamente Reconocimiento total de Comercialización I LA 2003 para Marketing Operativo LA 2022 | [Documento](https://bo.unsa.edu.ar/cdeco/R2024/R-CDECO-2024-0278.pdf) |
-
+| CDECO Nº 310/26 | Régimen de equivalencias de **asignaturas** desde CPN 2003, LA 2003 y CP 2019 para LA 2022 y LE 2022 | [Documento](https://bo.unsa.edu.ar/cdeco/R2026/R-CDECO-2026-0310.pdf) |
 </details>
 
 ---
@@ -126,7 +126,7 @@ Repositorio de resoluciones y documentación general que sirven como respaldo no
 | CS Nº 067/25| **Plan de estudios** de la carrera TUA 2025 | [Documento](https://bo.unsa.edu.ar/cs/R2025/R-CS-2025-067.pdf) |
 | CDECO Nº 590/24| Régimen de **Correlatividades** de la carrera TUA 2025 | [Documento](https://bo.unsa.edu.ar/cdeco/R2024/R-CDECO-2024-0590.pdf) |
 | CDECO Nº 589/24| Régimen de **Equivalencias** de la carrera TUA 2025 (CP 2019, CPN 2003 -> Sede Salta y Sede Regional Tartagal, LA 2003, 2022 -> Sede Salta y Sede Sur Metan- Rosario de la Frontera) | [Documento](https://bo.unsa.edu.ar/cdeco/R2024/R-CDECO-2024-0589.pdf) |
-| CS Nº 069/25| Régimen de **Equivalencias** de materias TUA 2025 | [Documento](https://bo.unsa.edu.ar/cdeco/R2024/R-CDECO-2024-0590.pdf) |
+| CS Nº 069/25| Régimen de **Equivalencias** de materias TUA 2025 | [Documento](https://bo.unsa.edu.ar/cs/R2025/R-CS-2025-069.pdf) |
 
 </details>
 
