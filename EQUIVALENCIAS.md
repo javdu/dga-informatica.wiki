@@ -146,7 +146,7 @@ Repositorio de resoluciones y documentación general que sirven como respaldo no
 <summary>TABLAS DE EQUIVALENCIAS</summary>
 
 | Descripción breve | URL |
-|---------------|-----------------|-----|
+|---------------|-----|
 | Licenciatura en Economía 2022 - Optativas| [Documento](https://drive.google.com/file/d/19tJjAwXaFIH50uPgmwyqFzwPiJGbPH2u/view?usp=sharing) |
 
 </details>
