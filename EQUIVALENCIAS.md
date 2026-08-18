@@ -140,5 +140,13 @@ Repositorio de resoluciones y documentación general que sirven como respaldo no
 | CDECO Nº 189/21| Régimen de **Correlatividades** de la carrera TUC 2021 | [Documento](https://bo.unsa.edu.ar/cs/R2021/R-CS-2021-0189.pdf) |
 | CDECO Nº 190/21| Régimen de **Equivalencias** de la carrera TUC 2021 (CP 2019, CPN 2003 -> Sede Salta y Sede Regional Tartagal, LA 2003 -> Sede Salta y Sede Sur Metan- Rosario de la Frontera) | [Documento](https://bo.unsa.edu.ar/cs/R2021/R-CS-2021-0190.pdf) |
 
+</details>
+
+<details>
+<summary>TABLAS DE EQUIVALENCIAS</summary>
+
+| Descripción breve | URL |
+|---------------|-----------------|-----|
+| Licenciatura en Economía 2022 - Optativas| [Documento](https://drive.google.com/file/d/19tJjAwXaFIH50uPgmwyqFzwPiJGbPH2u/view?usp=sharing) |
 
 </details>
