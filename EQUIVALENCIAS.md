@@ -25,7 +25,7 @@ Repositorio de resoluciones y documentación general que sirven como respaldo no
 | CDECO Nº 214/24 | Régimen de equivalencias de **asignaturas** desde LE 2022 para LA 2022 | [Documento](https://bo.unsa.edu.ar/cdeco/R2024/R-CDECO-2024-0214.pdf) |
 | CDECO Nº 215/24 | Régimen de equivalencias de **asignaturas** desde LA 2022 para LE 2022 | [Documento](https://bo.unsa.edu.ar/cdeco/R2024/R-CDECO-2024-0215.pdf) |
 | CDECO Nº 447/24 | Reconocimiento total de **asignaturas** Derecho de Empresas en Crisis LA 2022 por Derecho Concursal CP 2019 | [Documento](https://bo.unsa.edu.ar/cdeco/R2024/R-CDECO-2024-0447.pdf) |
-| CDECO Nº 480/24 | Reconocimiento parcial de **asignatura optativa** Balance Social LA 2003, LE 2003 y CPN 2003 para Seminario de Responsabilidad Social LA 2022 | [Documento](https://bo.unsa.edu.ar/cdeco/R2024/R-CDECO-2024-0447.pdf) |
+| CDECO Nº 480/24 | Reconocimiento parcial de **asignatura optativa** Balance Social LA 2003, LE 2003 y CPN 2003 para Seminario de Responsabilidad Social LA 2022 | [Documento](https://bo.unsa.edu.ar/cdeco/R2024/R-CDECO-2024-0480.pdf) |
 | CDECO Nº 649/24 | Reconocimiento de actividades curriculares **optativas** CP 2019, LA 2022 y LE 2022 | [Documento](https://bo.unsa.edu.ar/cdeco/R2024/R-CDECO-2024-0649.pdf) |
 | CDECO Nº 18/25  | Reconocimiento de **asignaturas** aprobadas en planes 1985 para LA y LE 2022 | [Documento](https://bo.unsa.edu.ar/cdeco/R2025/R-CDECO-2025-0018.pdf) |
 | CDECO Nº 207/25 | Reconocimiento de **asignaturas** aprobadas planes 1973 a CP 2019, LA y LE 2022 | [Documento](https://bo.unsa.edu.ar/cdeco/R2025/R-CDECO-2025-0207.pdf) |
