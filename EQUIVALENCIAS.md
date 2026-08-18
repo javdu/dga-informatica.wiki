@@ -147,9 +147,10 @@ Repositorio de resoluciones y documentación general que sirven como respaldo no
 
 | Descripción breve | URL |
 |---------------|-----|
-| Licenciatura en Economía 2022 | [Documento](https://drive.google.com/file/d/1lbtVp3pHzLh9Ud4oz8gWxR8cnoeX2R4C/view?usp=drive_link) |
-| Licenciatura en Economía 2022 - Optativas| [Documento](https://drive.google.com/file/d/19tJjAwXaFIH50uPgmwyqFzwPiJGbPH2u/view?usp=sharing) |
-| Licenciatura en Administración 2022 | [Documento](https://drive.google.com/file/d/13bkyYycJApL-o_KS-47hsxnOgJoKVtUb/view?usp=sharing) |
-| Contador Público 2019 | [Documento](https://drive.google.com/file/d/1P3W-C7zc61mGxSo28Ihad1oK59-8Bilv/view?usp=drive_link) |
-| Contador Público 2019 - Optativas| [Documento](https://drive.google.com/file/d/11-pDgcmw_C01nCaLElrU9vpwBGgXO91z/view?usp=sharing) |
+| Licenciatura en Economía 2022 | [Documento](https://docs.google.com/spreadsheets/d/1L_zJsFXRfIFHm9_3SvQwtx4-U1rHhKxS/edit?usp=drive_link&ouid=116726498274622762615&rtpof=true&sd=true) |
+| Licenciatura en Economía 2022 - Optativas| [Documento](https://docs.google.com/spreadsheets/d/1xzaSDhntlRbywtJzXFz5Usd8uRTj5w5Z/edit?usp=drive_link&ouid=116726498274622762615&rtpof=true&sd=true) |
+| Licenciatura en Administración 2022 | [Documento](https://docs.google.com/spreadsheets/d/1D55Ma174SSTvZG28XXx-_nUDHhexOtIS/edit?usp=drive_link&ouid=116726498274622762615&rtpof=true&sd=true) |
+| Licenciatura en Administración 2022 - Optativas| [Documento](https://docs.google.com/spreadsheets/d/1ebfOyB5tQ1xTWfBlIa4B2tmObsO1dXr4/edit?usp=drive_link&ouid=116726498274622762615&rtpof=true&sd=true) |
+| Contador Público 2019 | [Documento](https://docs.google.com/spreadsheets/d/1ihe6si7hbu-32XGZOzdfSHCj0lA2kqm4/edit?usp=drive_link&ouid=116726498274622762615&rtpof=true&sd=true) |
+| Contador Público 2019 - Optativas| [Documento](https://docs.google.com/spreadsheets/d/1AfnCpPLYY8jj2o8dlaHJyKHnWgmSWAR_/edit?usp=drive_link&ouid=116726498274622762615&rtpof=true&sd=true) |
 </details>
