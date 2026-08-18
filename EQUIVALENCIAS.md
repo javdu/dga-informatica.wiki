@@ -147,6 +147,6 @@ Repositorio de resoluciones y documentación general que sirven como respaldo no
 
 | Descripción breve | URL |
 |---------------|-----|
+| Licenciatura en Economía 2022 | [Documento](https://drive.google.com/file/d/1lbtVp3pHzLh9Ud4oz8gWxR8cnoeX2R4C/view?usp=drive_link) |
 | Licenciatura en Economía 2022 - Optativas| [Documento](https://drive.google.com/file/d/19tJjAwXaFIH50uPgmwyqFzwPiJGbPH2u/view?usp=sharing) |
-
 </details>
