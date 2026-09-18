@@ -157,6 +157,20 @@ Repositorio de resoluciones y documentación general que sirven como respaldo no
 <details>
 <summary>CANTIDAD DE MATERIAS Y PORCENTAJES DE AVANCE DE PROPUESTAS DE GRADO</summary>
 
+<details>
+<summary>CANTIDAD DE MATERIAS Y PORCENTAJES DE AVANCE DE PROPUESTAS DE GRADO</summary>
+
+| Propuesta de grado | Materias según Plan de Estudios | Materias aprobadas (Plan − 1) | % avance con 1 materia pendiente | Materias modulares en el sistema | Materias aprobadas (Sistema − 1) | % avance con 1 materia pendiente |
+|---------------------|--------------------------------:|-------------------------------:|---------------------------------:|----------------------------------:|----------------------------------:|---------------------------------:|
+| Licenciatura en Administración 2003 | 35 | 34 | 97,14% | 41 | 40 | 97,56% |
+| Contador Público Nacional 2003 | 36 | 35 | 97,22% | 39 | 38 | 97,44% |
+| Licenciatura en Economía 2003 | 38 | 37 | 97,37% | 40 | 39 | 97,50% |
+| Contador Público 2019 | 39 | 38 | 97,44% | 39 | 38 | 97,44% |
+| Licenciatura en Administración 2022 | 43 | 42 | 97,67% | 43 | 42 | 97,67% |
+| Licenciatura en Economía 2022 | 41 | 40 | 97,56% | 41 | 40 | 97,56% |
+
+</details>
+
 | Cantidad | LA 2003 | CPN 2003 | LE 2003 | CP 2019 | LA 2022 | LE 2022 |
 |----------:|--------:|---------:|--------:|--------:|--------:|--------:|
 | 1  | 2,86% | 2,78% | 2,63% | 2,56% | 2,33% | 2,44% |
@@ -202,15 +216,6 @@ Repositorio de resoluciones y documentación general que sirven como respaldo no
 | 41 | — | — | — | — | 95,35% | 100,00% |
 | 42 | — | — | — | — | 97,67% | — |
 | 43 | — | — | — | — | 100,00% | — |
-
-**Referencias:**
-
-- **LA 2003:** 35 materias
-- **CPN 2003:** 36 materias
-- **LE 2003:** 38 materias
-- **CP 2019:** 39 materias
-- **LA 2022:** 43 materias
-- **LE 2022:** 41 materias
 
 </details>
 </details>
