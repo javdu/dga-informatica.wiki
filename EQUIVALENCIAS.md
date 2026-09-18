@@ -159,7 +159,7 @@ Repositorio de resoluciones y documentación general que sirven como respaldo no
 <summary>CANTIDAD DE MATERIAS Y PORCENTAJES DE AVANCE DE PROPUESTAS DE GRADO</summary>
 
 <details>
-&nbsp;&nbsp;&nbsp;<summary>Licenciatura en Administración 2003</summary>
+<summary>Licenciatura en Administración 2003</summary>
 
 | Cantidad | Porcentaje |
 |----------:|-----------:|
@@ -178,7 +178,7 @@ Repositorio de resoluciones y documentación general que sirven como respaldo no
 </details>
 
 <details>
-&nbsp;&nbsp;&nbsp;<summary>Contador Público Nacional 2003</summary>
+<summary>Contador Público Nacional 2003</summary>
 
 | Cantidad | Porcentaje |
 |----------:|-----------:|
@@ -196,7 +196,7 @@ Repositorio de resoluciones y documentación general que sirven como respaldo no
 
 </details>
 <details>
-&nbsp;&nbsp;&nbsp;<summary>Licenciatura en Economía 2003</summary>
+<summary>Licenciatura en Economía 2003</summary>
 
 | Cantidad | Porcentaje |
 |----------:|-----------:|
