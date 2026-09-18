@@ -233,7 +233,7 @@ Repositorio de resoluciones y documentación general que sirven como respaldo no
 
 </details>
 <details>
-<summary>LICENCIATURA EN ADMINISTRACIÓN 2022</summary>
+<summary>Licenciatura en Administración 2022</summary>
 
 | Cantidad | Porcentaje |
 |----------:|-----------:|
@@ -251,4 +251,5 @@ Repositorio de resoluciones y documentación general que sirven como respaldo no
 | 43 | 100,00% |
 
 </details>
+
 </details>
