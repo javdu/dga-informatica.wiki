@@ -232,4 +232,23 @@ Repositorio de resoluciones y documentación general que sirven como respaldo no
 | 39 | 100,00% |
 
 </details>
+<details>
+<summary>LICENCIATURA EN ADMINISTRACIÓN 2022</summary>
+
+| Cantidad | Porcentaje |
+|----------:|-----------:|
+| ... | ... |
+| 33 | 76,74% |
+| 34 | 79,07% |
+| 35 | 81,40% |
+| 36 | 83,72% |
+| 37 | 86,05% |
+| 38 | 88,37% |
+| 39 | 90,70% |
+| 40 | 93,02% |
+| 41 | 95,35% |
+| 42 | 97,67% |
+| 43 | 100,00% |
+
+</details>
 </details>
