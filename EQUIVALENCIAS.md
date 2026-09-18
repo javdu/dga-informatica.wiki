@@ -157,8 +157,6 @@ Repositorio de resoluciones y documentación general que sirven como respaldo no
 <details>
 <summary>CANTIDAD DE MATERIAS Y PORCENTAJES DE AVANCE DE PROPUESTAS DE GRADO</summary>
 
-<details>
-<summary>CANTIDAD DE MATERIAS Y PORCENTAJES DE AVANCE DE PROPUESTAS DE GRADO</summary>
 
 | Propuesta de grado | Materias según Plan de Estudios | Materias aprobadas (Plan − 1) | % avance con 1 materia pendiente | Materias modulares en el sistema | Materias aprobadas (Sistema − 1) | % avance con 1 materia pendiente |
 |---------------------|--------------------------------:|-------------------------------:|---------------------------------:|----------------------------------:|----------------------------------:|---------------------------------:|
@@ -169,7 +167,6 @@ Repositorio de resoluciones y documentación general que sirven como respaldo no
 | Licenciatura en Administración 2022 | 43 | 42 | 97,67% | 43 | 42 | 97,67% |
 | Licenciatura en Economía 2022 | 41 | 40 | 97,56% | 41 | 40 | 97,56% |
 
-</details>
 
 | Cantidad | LA 2003 | CPN 2003 | LE 2003 | CP 2019 | LA 2022 | LE 2022 |
 |----------:|--------:|---------:|--------:|--------:|--------:|--------:|
