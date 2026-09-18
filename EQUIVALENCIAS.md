@@ -213,5 +213,4 @@ Repositorio de resoluciones y documentación general que sirven como respaldo no
 - **LE 2022:** 41 materias
 
 </details>
-<details>
 </details>
