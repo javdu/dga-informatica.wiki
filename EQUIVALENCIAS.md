@@ -154,3 +154,64 @@ Repositorio de resoluciones y documentación general que sirven como respaldo no
 | Contador Público 2019 | [Documento](https://docs.google.com/spreadsheets/d/1ihe6si7hbu-32XGZOzdfSHCj0lA2kqm4/edit?usp=drive_link&ouid=116726498274622762615&rtpof=true&sd=true) |
 | Contador Público 2019 - Optativas| [Documento](https://docs.google.com/spreadsheets/d/1AfnCpPLYY8jj2o8dlaHJyKHnWgmSWAR_/edit?usp=drive_link&ouid=116726498274622762615&rtpof=true&sd=true) |
 </details>
+
+<details>
+<summary>CANTIDAD DE MATERIAS Y PORCENTAJES DE AVANCE DE PROPUESTAS DE GRADO</summary>
+
+<details>
+<summary>LICENCIATURA EN ADMINISTRACIÓN 2003</summary>
+
+| Cantidad | Porcentaje |
+|----------:|-----------:|
+| 1 | 2,86% |
+| 2 | 5,71% |
+| 3 | 8,57% |
+| 4 | 11,43% |
+| 5 | 14,29% |
+| 6 | 17,14% |
+| 7 | 20,00% |
+| 8 | 22,86% |
+| 9 | 25,71% |
+| 10 | 28,57% |
+| 11 | 31,43% |
+| 12 | 34,29% |
+| 13 | 37,14% |
+| 14 | 40,00% |
+| 15 | 42,86% |
+| 16 | 45,71% |
+| 17 | 48,57% |
+| 18 | 51,43% |
+| 19 | 54,29% |
+| 20 | 57,14% |
+| 21 | 60,00% |
+| 22 | 62,86% |
+| 23 | 65,71% |
+| 24 | 68,57% |
+| 25 | 71,43% |
+| 26 | 74,29% |
+| 27 | 77,14% |
+| 28 | 80,00% |
+| 29 | 82,86% |
+| 30 | 85,71% |
+| 31 | 88,57% |
+| 32 | 91,43% |
+| 33 | 94,29% |
+| 34 | 97,14% |
+| 35 | 100,00% |
+
+</details>
+
+<details>
+<summary>CONTADOR PÚBLICO NACIONAL 2003</summary>
+
+| Cantidad | Porcentaje |
+|----------:|-----------:|
+| 1 | 2,86% |
+| 2 | 5,71% |
+| 3 | 8,57% |
+| ... | ... |
+| 35 | 100,00% |
+
+</details>
+
+</details>
