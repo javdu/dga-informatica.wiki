@@ -178,15 +178,21 @@ Repositorio de resoluciones y documentación general que sirven como respaldo no
 </details>
 
 <details>
-<summary>CONTADOR PÚBLICO NACIONAL 2003</summary>
+<summary>Contador Público Nacional 2003</summary>
 
 | Cantidad | Porcentaje |
 |----------:|-----------:|
-| 1 | 2,86% |
-| 2 | 5,71% |
-| 3 | 8,57% |
 | ... | ... |
-| 35 | 100,00% |
+| 27 | 75,00% |
+| 28 | 77,78% |
+| 29 | 80,56% |
+| 30 | 83,33% |
+| 31 | 86,11% |
+| 32 | 88,89% |
+| 33 | 91,67% |
+| 34 | 94,44% |
+| 35 | 97,22% |
+| 36 | 100,00% |
 
 </details>
 
