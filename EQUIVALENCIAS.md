@@ -213,4 +213,23 @@ Repositorio de resoluciones y documentación general que sirven como respaldo no
 | 38 | 100,00% |
 
 </details>
+<details>
+<summary>CONTADOR PÚBLICO 2019</summary>
+
+| Cantidad | Porcentaje |
+|----------:|-----------:|
+| ... | ... |
+| 29 | 74,36% |
+| 30 | 76,92% |
+| 31 | 79,49% |
+| 32 | 82,05% |
+| 33 | 84,62% |
+| 34 | 87,18% |
+| 35 | 89,74% |
+| 36 | 92,31% |
+| 37 | 94,87% |
+| 38 | 97,44% |
+| 39 | 100,00% |
+
+</details>
 </details>
