@@ -164,12 +164,6 @@ Repositorio de resoluciones y documentación general que sirven como respaldo no
 | Cantidad | Porcentaje |
 |----------:|-----------:|
 | ... | ... |
-| 20 | 57,14% |
-| 21 | 60,00% |
-| 22 | 62,86% |
-| 23 | 65,71% |
-| 24 | 68,57% |
-| 25 | 71,43% |
 | 26 | 74,29% |
 | 27 | 77,14% |
 | 28 | 80,00% |
