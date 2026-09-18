@@ -214,7 +214,7 @@ Repositorio de resoluciones y documentación general que sirven como respaldo no
 
 </details>
 <details>
-<summary>CONTADOR PÚBLICO 2019</summary>
+<summary>Contador Público 2019</summary>
 
 | Cantidad | Porcentaje |
 |----------:|-----------:|
