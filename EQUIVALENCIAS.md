@@ -166,7 +166,9 @@ Repositorio de resoluciones y documentación general que sirven como respaldo no
 | Contador Público 2019 | 39 | 38 | 97,44% | 39 | 38 | 97,44% |
 | Licenciatura en Administración 2022 | 43 | 42 | 97,67% | 43 | 42 | 97,67% |
 | Licenciatura en Economía 2022 | 41 | 40 | 97,56% | 41 | 40 | 97,56% |
-
+</details>
+<details>
+<summary>CANTIDAD DE MATERIAS Y PORCENTAJES DE AVANCE DE PROPUESTAS DE GRADO - LISTADO COMPLETO</summary>
 
 | Cantidad | LA 2003 | CPN 2003 | LE 2003 | CP 2019 | LA 2022 | LE 2022 |
 |----------:|--------:|---------:|--------:|--------:|--------:|--------:|
