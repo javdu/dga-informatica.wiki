@@ -195,5 +195,22 @@ Repositorio de resoluciones y documentación general que sirven como respaldo no
 | 36 | 100,00% |
 
 </details>
+<details>
+<summary>Licenciatura en Economía 2003</summary>
 
+| Cantidad | Porcentaje |
+|----------:|-----------:|
+| ... | ... |
+| 29 | 76,32% |
+| 30 | 78,95% |
+| 31 | 81,58% |
+| 32 | 84,21% |
+| 33 | 86,84% |
+| 34 | 89,47% |
+| 35 | 92,11% |
+| 36 | 94,74% |
+| 37 | 97,37% |
+| 38 | 100,00% |
+
+</details>
 </details>
