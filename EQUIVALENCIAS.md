@@ -251,5 +251,23 @@ Repositorio de resoluciones y documentación general que sirven como respaldo no
 | 43 | 100,00% |
 
 </details>
+<details>
+<summary>Licenciatura en Economía 2022</summary>
 
+| Cantidad | Porcentaje |
+|----------:|-----------:|
+| ... | ... |
+| 31 | 75,61% |
+| 32 | 78,05% |
+| 33 | 80,49% |
+| 34 | 82,93% |
+| 35 | 85,37% |
+| 36 | 87,80% |
+| 37 | 90,24% |
+| 38 | 92,68% |
+| 39 | 95,12% |
+| 40 | 97,56% |
+| 41 | 100,00% |
+
+</details>
 </details>
