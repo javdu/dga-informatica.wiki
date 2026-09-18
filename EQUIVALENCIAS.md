@@ -159,29 +159,11 @@ Repositorio de resoluciones y documentación general que sirven como respaldo no
 <summary>CANTIDAD DE MATERIAS Y PORCENTAJES DE AVANCE DE PROPUESTAS DE GRADO</summary>
 
 <details>
-<summary>LICENCIATURA EN ADMINISTRACIÓN 2003</summary>
+<summary>Licenciatura en Administración 2003</summary>
 
 | Cantidad | Porcentaje |
 |----------:|-----------:|
-| 1 | 2,86% |
-| 2 | 5,71% |
-| 3 | 8,57% |
-| 4 | 11,43% |
-| 5 | 14,29% |
-| 6 | 17,14% |
-| 7 | 20,00% |
-| 8 | 22,86% |
-| 9 | 25,71% |
-| 10 | 28,57% |
-| 11 | 31,43% |
-| 12 | 34,29% |
-| 13 | 37,14% |
-| 14 | 40,00% |
-| 15 | 42,86% |
-| 16 | 45,71% |
-| 17 | 48,57% |
-| 18 | 51,43% |
-| 19 | 54,29% |
+| ... | ... |
 | 20 | 57,14% |
 | 21 | 60,00% |
 | 22 | 62,86% |
