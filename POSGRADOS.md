@@ -57,6 +57,7 @@ Documentación de respaldo para las carreras de posgrado de la Facultad de Cienc
 
 |Nº Resolución|Descripción breve|URL|
 |---|---|---|
+|CS Nº 094/2024|Crea la carrera de posgrado *Doctorado en Ciencias Económicas*.|[Documento](https://bo.unsa.edu.ar/cs/R2024/R-CS-2024-094.pdf)|
 |Res. Ministerial Nº 1179/25 |(Enlace para ver la Resolución Ministerial)|[Documento](https://drive.google.com/file/d/1YZV075C__pWett5jI8k6O4o8tvHhv-Yo/view?usp=drive_link)|
 
 </details>
@@ -71,6 +72,7 @@ Documentación de respaldo para las carreras de posgrado de la Facultad de Cienc
 
 |Nº Resolución|Descripción breve|URL|
 |---|---|---|
+|CS Nº 038/2017|Crea la carrera de posgrado *Maestria en Economía del Desarrollo*.|[Documento](https://bo.unsa.edu.ar/cs/R2017/R-CS-2017-0038.pdf)|
 |Res. Ministerial Nº 2478/20 |(Enlace para ver la Resolución Ministerial)|[Documento](https://drive.google.com/file/d/1hcsdyGmWMGsMG4bsco6Xjbo6UXiAQMUO/view?usp=drive_link)|
 
 </details>
