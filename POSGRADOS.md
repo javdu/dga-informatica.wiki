@@ -26,7 +26,7 @@ Documentación de respaldo para las carreras de posgrado de la Facultad de Cienc
 |Nº Resolución|Descripción breve|URL|
 |---|---|---|
 |CS Nº 304/2000|Plan de estudios de las carreras de *Profesorado en Ciencias Económicas* y *Profesorado en Ciencias Jurídicas* que se dictan en la Facultad, identificado como “Plan de Estudios 1996”.|[Documento](https://bo.unsa.edu.ar/cs/R2000/R-CS-2000-0304.pdf)|
-|Res. Ministerial Nº 1186/05 |(Descripción no disponible)|[Documento](https://drive.google.com/file/d/19No3jr1ruXQ9t3BcKQclL0feEz698sf8/view?usp=drive_link)|
+|Res. Ministerial Nº 1186/05 |(Enlace para ver la Resolución Ministerial)|[Documento](https://drive.google.com/file/d/19No3jr1ruXQ9t3BcKQclL0feEz698sf8/view?usp=drive_link)|
 
 </details>
 
@@ -35,7 +35,7 @@ Documentación de respaldo para las carreras de posgrado de la Facultad de Cienc
 |Nº Resolución|Descripción breve|URL|
 |---|---|---|
 |CS Nº 304/2000|Plan de estudios de las carreras de *Profesorado en Ciencias Económicas* y *Profesorado en Ciencias Jurídicas* que se dictan en la Facultad, identificado como “Plan de Estudios 1996”.|[Documento](https://bo.unsa.edu.ar/cs/R2000/R-CS-2000-0304.pdf)|
-|Res. Ministerial Nº 1186/05 |(Descripción no disponible)|[Documento]()|
+|Res. Ministerial Nº 1186/05 |(Enlace para ver la Resolución Ministerial)|[Documento](https://drive.google.com/file/d/19No3jr1ruXQ9t3BcKQclL0feEz698sf8/view?usp=drive_link)|
 
 </details>
 
@@ -44,7 +44,7 @@ Documentación de respaldo para las carreras de posgrado de la Facultad de Cienc
 |Nº Resolución|Descripción breve|URL|
 |---|---|---|
 |CS Nº 146/2017|Crea la carrera de posgrado *Especialización en Fiscalía Penal Acusatoria* (EFPA).|[Documento](https://bo.unsa.edu.ar/cs/R2017/R-CS-2017-0146.pdf)|
-|Res. Ministerial Nº 1807/21 |(Descripción no disponible)|[Documento]()|
+|Res. Ministerial Nº 1807/21 |Enlace para ver la Resolución Ministerial|[Documento](https://drive.google.com/file/d/1oImaNp_GwnivAgVfnvFnm01NBIQcg7Og/view?usp=drive_link)|
 
 </details>
 <details><summary>Maestria en Contabilidad y Auditoria</summary>
