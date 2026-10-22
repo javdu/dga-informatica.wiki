@@ -47,3 +47,27 @@ Documentación de respaldo para las carreras de posgrado de la Facultad de Cienc
 |Res. Ministerial Nº 1807/21 |(Descripción no disponible)|[Documento]()|
 
 </details>
+<details><summary>Maestria en Contabilidad y Auditoria</summary>
+
+|Nº Resolución|Descripción breve|URL|
+|---|---|---|
+
+</details>
+<details><summary>Doctorado en Ciencias Económicas</summary>
+
+|Nº Resolución|Descripción breve|URL|
+|---|---|---|
+
+</details>
+<details><summary>Maestría en Derecho Privado</summary>
+
+|Nº Resolución|Descripción breve|URL|
+|---|---|---|
+
+</details>
+<details><summary>Maestría en Economía del Desarrollo</summary>
+
+|Nº Resolución|Descripción breve|URL|
+|---|---|---|
+
+</details>
