@@ -27,7 +27,7 @@ Documentación de respaldo para las carreras de posgrado de la Facultad de Cienc
 |Nº Resolución|Descripción breve|URL|
 |---|---|---|
 |CS Nº 304/2000|Plan de estudios de las carreras de *Profesorado en Ciencias Económicas* y *Profesorado en Ciencias Jurídicas* que se dictan en la Facultad, identificado como “Plan de Estudios 1996”.|[Documento](https://bo.unsa.edu.ar/cs/R2000/R-CS-2000-0304.pdf)|
-|Res. Ministerial Nº 1186/05 |(Enlace para ver la Resolución Ministerial)|[Documento](https://drive.google.com/file/d/19No3jr1ruXQ9t3BcKQclL0feEz698sf8/view?usp=drive_link)|
+|Res. Ministerial Nº 1186/05 |Enlace para ver la Resolución Ministerial|[Documento](https://drive.google.com/file/d/19No3jr1ruXQ9t3BcKQclL0feEz698sf8/view?usp=drive_link)|
 
 </details>
 
@@ -36,7 +36,7 @@ Documentación de respaldo para las carreras de posgrado de la Facultad de Cienc
 |Nº Resolución|Descripción breve|URL|
 |---|---|---|
 |CS Nº 304/2000|Plan de estudios de las carreras de *Profesorado en Ciencias Económicas* y *Profesorado en Ciencias Jurídicas* que se dictan en la Facultad, identificado como “Plan de Estudios 1996”.|[Documento](https://bo.unsa.edu.ar/cs/R2000/R-CS-2000-0304.pdf)|
-|Res. Ministerial Nº 1186/05 |(Enlace para ver la Resolución Ministerial)|[Documento](https://drive.google.com/file/d/19No3jr1ruXQ9t3BcKQclL0feEz698sf8/view?usp=drive_link)|
+|Res. Ministerial Nº 1186/05 |Enlace para ver la Resolución Ministerial|[Documento](https://drive.google.com/file/d/19No3jr1ruXQ9t3BcKQclL0feEz698sf8/view?usp=drive_link)|
 
 </details>
 
@@ -61,7 +61,7 @@ Documentación de respaldo para las carreras de posgrado de la Facultad de Cienc
 |Nº Resolución|Descripción breve|URL|
 |---|---|---|
 |CS Nº 094/2024|Crea la carrera de posgrado *Doctorado en Ciencias Económicas*.|[Documento](https://bo.unsa.edu.ar/cs/R2024/R-CS-2024-094.pdf)|
-|Res. Ministerial Nº 1179/25 |(Enlace para ver la Resolución Ministerial)|[Documento](https://drive.google.com/file/d/1YZV075C__pWett5jI8k6O4o8tvHhv-Yo/view?usp=drive_link)|
+|Res. Ministerial Nº 1179/25 |Enlace para ver la Resolución Ministerial|[Documento](https://drive.google.com/file/d/1YZV075C__pWett5jI8k6O4o8tvHhv-Yo/view?usp=drive_link)|
 
 </details>
 <details><summary>Maestría en Derecho Privado</summary>
@@ -69,7 +69,7 @@ Documentación de respaldo para las carreras de posgrado de la Facultad de Cienc
 |Nº Resolución|Descripción breve|URL|
 |---|---|---|
 |CS Nº 152/2018|Crea la carrera de posgrado *Maestría en Derecho Privado*.|[Documento](https://bo.unsa.edu.ar/cs/R2018/R-CS-2018-0152.pdf)|
-|Res. Ministerial Nº 905/25 |(Enlace para ver la Resolución Ministerial)|[Documento](https://drive.google.com/file/d/119i_uH9uTXTSUJObsyX_fWKnclleTM5c/view?usp=drive_link)|
+|Res. Ministerial Nº 905/25 |Enlace para ver la Resolución Ministerial|[Documento](https://drive.google.com/file/d/119i_uH9uTXTSUJObsyX_fWKnclleTM5c/view?usp=drive_link)|
 
 </details>
 <details><summary>Maestría en Economía del Desarrollo</summary>
@@ -77,7 +77,7 @@ Documentación de respaldo para las carreras de posgrado de la Facultad de Cienc
 |Nº Resolución|Descripción breve|URL|
 |---|---|---|
 |CS Nº 038/2017|Crea la carrera de posgrado *Maestria en Economía del Desarrollo*.|[Documento](https://bo.unsa.edu.ar/cs/R2017/R-CS-2017-0038.pdf)|
-|Res. Ministerial Nº 2478/20 |(Enlace para ver la Resolución Ministerial)|[Documento](https://drive.google.com/file/d/1hcsdyGmWMGsMG4bsco6Xjbo6UXiAQMUO/view?usp=drive_link)|
+|Res. Ministerial Nº 2478/20 |Enlace para ver la Resolución Ministerial|[Documento](https://drive.google.com/file/d/1hcsdyGmWMGsMG4bsco6Xjbo6UXiAQMUO/view?usp=drive_link)|
 
 </details>
 <details><summary>Magister En Administración Financiera Y Control Del Sector Público</summary>
