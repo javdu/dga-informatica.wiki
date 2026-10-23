@@ -80,10 +80,11 @@ Documentación de respaldo para las carreras de posgrado de la Facultad de Cienc
 |Res. Ministerial Nº 2478/20 |(Enlace para ver la Resolución Ministerial)|[Documento](https://drive.google.com/file/d/1hcsdyGmWMGsMG4bsco6Xjbo6UXiAQMUO/view?usp=drive_link)|
 
 </details>
-<details><summary>Magister en Administración Financiera y Control del Sector Público</summary>
+<details><summary>Magister En Administración Financiera Y Control Del Sector Público</summary>
 
 |Nº Resolución|Descripción breve|URL|
 |---|---|---|
-
+|CS Nº 001/13|Texto ordenado del plan de estudios de la carrera de posgrado *Magister En Administración Financiera Y Control Del Sector Público*.|[Documento](https://bo.unsa.edu.ar/cs/R2013/R-CS-2013-0001.pdf)|
+|Res. Ministerial Nº 505/2023 |Enlace de la resolución|[Documento](https://drive.google.com/file/d/1ZcO3ePbQjO5HSUUce_SOx4s9Bbq-1l2L/view?usp=drive_link)|
 
 </details>
