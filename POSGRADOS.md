@@ -7,6 +7,7 @@ Documentación de respaldo para las carreras de posgrado de la Facultad de Cienc
 |---|---|---|
 |CDECO Nº 240/19|Autoriza el dictado de la 10.ª cohorte de la carrera de posgrado *Especialización en Tributación*, acreditada por CONEAU mediante Resolución Nº 310/16, con los lineamientos académicos establecidos en la Resolución CS Nº 469/17, a partir del segundo cuatrimestre del período lectivo 2019.|[Documento](https://bo.unsa.edu.ar/cdeco/R2019/R-CDECO-2019-0240.pdf)|
 |CS Nº 469/17|Ratifica los artículos 1.º, 2.º y 3.º de la Resolución Nº 356/17 del Consejo Directivo de la Facultad, que modifica la Resolución CD Nº 191/15 (ratificada por Resolución CS Nº 558/15), respecto del plan de estudios de la carrera de posgrado *Especialización en Tributación*, acreditada por CONEAU mediante Resolución Nº 310/16, conforme al Anexo I de la presente resolución.|[Documento](https://bo.unsa.edu.ar/cs/R2017/R-CS-2017-0469.pdf)|
+|Res. Ministerial N° 595/2025 |Enlace de la resolución|[Documento](https://drive.google.com/file/d/1LDwjhI5TUBKS5rUqMFclcCo88sXM2qBU/view?usp=drive_link)
 |CONEAU Nº 3339/17 (APN ME) Res. 310/16|(Descripción no disponible)|[Documento]()|
 |Res. Ministerial Nº 3339/17 |(Descripción no disponible)|[Documento]()|
 
@@ -17,7 +18,7 @@ Documentación de respaldo para las carreras de posgrado de la Facultad de Cienc
 |Nº Resolución|Descripción breve|URL|
 |---|---|---|
 |CS Nº 347/16|Texto ordenado del plan de estudios de la carrera de posgrado *Especialización en Administración y Gerencia Financiera Públicas*.|[Documento](https://bo.unsa.edu.ar/cs/R2016/R-CS-2016-0347.pdf)|
-
+|Res. Ministerial Nº 151/2023 |Enlace de la resolución|[Documento](https://drive.google.com/file/d/1YXI0CP9EtAFfic76g40keww9iUlYzl8r/view?usp=drive_link)|
 
 </details>
 
@@ -51,6 +52,8 @@ Documentación de respaldo para las carreras de posgrado de la Facultad de Cienc
 
 |Nº Resolución|Descripción breve|URL|
 |---|---|---|
+|CS Nº 152/2018|Crea la carrera de posgrado *Maestria en Contabilidad y Auditoria* (EFPA).|[Documento](https://bo.unsa.edu.ar/cs/R2018/R-CS-2018-0152.pdf)|
+|Res. Ministerial Nº 907/25 |Enlace para ver la Resolución Ministerial|[Documento](https://drive.google.com/file/d/119i_uH9uTXTSUJObsyX_fWKnclleTM5c/view?usp=drive_link)|
 
 </details>
 <details><summary>Doctorado en Ciencias Económicas</summary>
@@ -64,8 +67,9 @@ Documentación de respaldo para las carreras de posgrado de la Facultad de Cienc
 <details><summary>Maestría en Derecho Privado</summary>
 
 |Nº Resolución|Descripción breve|URL|
-
 |---|---|---|
+|CS Nº 152/2018|Crea la carrera de posgrado *Maestría en Derecho Privado*.|[Documento](https://bo.unsa.edu.ar/cs/R2018/R-CS-2018-0152.pdf)|
+|Res. Ministerial Nº 905/25 |(Enlace para ver la Resolución Ministerial)|[Documento](https://drive.google.com/file/d/119i_uH9uTXTSUJObsyX_fWKnclleTM5c/view?usp=drive_link)|
 
 </details>
 <details><summary>Maestría en Economía del Desarrollo</summary>
