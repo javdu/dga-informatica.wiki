@@ -80,3 +80,10 @@ Documentación de respaldo para las carreras de posgrado de la Facultad de Cienc
 |Res. Ministerial Nº 2478/20 |(Enlace para ver la Resolución Ministerial)|[Documento](https://drive.google.com/file/d/1hcsdyGmWMGsMG4bsco6Xjbo6UXiAQMUO/view?usp=drive_link)|
 
 </details>
+<details><summary>Magister en Administración Financiera y Control del Sector Público</summary>
+
+|Nº Resolución|Descripción breve|URL|
+|---|---|---|
+
+
+</details>
