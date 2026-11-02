@@ -92,6 +92,7 @@ Documentación de respaldo para las carreras de posgrado de la Facultad de Cienc
 
 </details>
 
+<details><summary>Cuadro Resumen de las propuestas de postgrado</summary>
 
 | NOMBRE PROPUESTA | RESOLUCIÓN MINISTERIAL | FECHA RM | RESOLUCIÓN CONSEJO SUPERIOR | FECHA RCS | DURACIÓN | CANT. MATERIAS |
 |---|---|---|---|---|---|---:|
@@ -105,3 +106,39 @@ Documentación de respaldo para las carreras de posgrado de la Facultad de Cienc
 | MAGÍSTER EN ECONOMÍA DEL DESARROLLO | [RM 2478/2020](https://drive.google.com/file/d/1hcsdyGmWMGsMG4bsco6Xjbo6UXiAQMUO/view?usp=drive_link) | 10/12/2020 | [RCS 038/17](https://bo.unsa.edu.ar/cs/R2017/R-CS-2017-0038.pdf) | 16/3/2017 | 20 meses | 18 |
 | ESPECIALIZACIÓN EN ADMINISTRACIÓN Y GERENCIA FINANCIERA PÚBLICAS | [RM 151/2023](https://drive.google.com/file/d/1YXI0CP9EtAFfic76g40keww9iUlYzl8r/view?usp=drive_link) | 3/4/2023 | [RCS 305/08](https://bo.unsa.edu.ar/cs/R2008/R-CS-2008-0305.pdf) | 10/7/2008 | 1 año | 18 |
 | DOCTORADO EN CIENCIAS ECONÓMICAS | [DM 1179/2025](https://drive.google.com/file/d/1YZV075C__pWett5jI8k6O4o8tvHhv-Yo/view?usp=drive_link) | 12/11/2025 | [RCS 94/2024](https://bo.unsa.edu.ar/cs/R2024/R-CS-2024-094.pdf) | 5/4/2024 | 3 años | 11 |
+
+</details>
+
+<details><summary>Porcentaje de avance de las propuestas de postgrado</summary>
+
+
+| **Cantidad** | **Profesor en Ciencias Jurídicas** | **Profesor en Ciencias Económicas** | **Especialista en Tributación** | **Magíster en Administración Financiera y Control del Sector Público** | **Magíster en Contabilidad y Auditoría** | **Especialista en Fiscalía Penal Acusatoria** | **Magíster en Derecho Privado** | **Magíster en Economía del Desarrollo** | **Especialización en Administración y Gerencia Financiera Públicas** | **Doctorado en Ciencias Económicas** |
+|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|
+| 1 | 33,33% | 33,33% | 12,50% | 4,00% | 14,29% | 5,00% | 3,70% | 5,56% | 5,56% | 9,09% |
+| 2 | 66,67% | 66,67% | 25,00% | 8,00% | 28,57% | 10,00% | 7,41% | 11,11% | 11,11% | 18,18% |
+| 3 | 100,00% | 100,00% | 37,50% | 12,00% | 42,86% | 15,00% | 11,11% | 16,67% | 16,67% | 27,27% |
+| 4 | — | — | 50,00% | 16,00% | 57,14% | 20,00% | 14,81% | 22,22% | 22,22% | 36,36% |
+| 5 | — | — | 62,50% | 20,00% | 71,43% | 25,00% | 18,52% | 27,78% | 27,78% | 45,45% |
+| 6 | — | — | 75,00% | 24,00% | 85,71% | 30,00% | 22,22% | 33,33% | 33,33% | 54,55% |
+| 7 | — | — | 87,50% | 28,00% | 100,00% | 35,00% | 25,93% | 38,89% | 38,89% | 63,64% |
+| 8 | — | — | 100,00% | 32,00% | — | 40,00% | 29,63% | 44,44% | 44,44% | 72,73% |
+| 9 | — | — | — | 36,00% | — | 45,00% | 33,33% | 50,00% | 50,00% | 81,82% |
+| 10 | — | — | — | 40,00% | — | 50,00% | 37,04% | 55,56% | 55,56% | 90,91% |
+| 11 | — | — | — | 44,00% | — | 55,00% | 40,74% | 61,11% | 61,11% | 100,00% |
+| 12 | — | — | — | 48,00% | — | 60,00% | 44,44% | 66,67% | 66,67% | — |
+| 13 | — | — | — | 52,00% | — | 65,00% | 48,15% | 72,22% | 72,22% | — |
+| 14 | — | — | — | 56,00% | — | 70,00% | 51,85% | 77,78% | 77,78% | — |
+| 15 | — | — | — | 60,00% | — | 75,00% | 55,56% | 83,33% | 83,33% | — |
+| 16 | — | — | — | 64,00% | — | 80,00% | 59,26% | 88,89% | 88,89% | — |
+| 17 | — | — | — | 68,00% | — | 85,00% | 62,96% | 94,44% | 94,44% | — |
+| 18 | — | — | — | 72,00% | — | 90,00% | 66,67% | 100,00% | 100,00% | — |
+| 19 | — | — | — | 76,00% | — | 95,00% | 70,37% | — | — | — |
+| 20 | — | — | — | 80,00% | — | 100,00% | 74,07% | — | — | — |
+| 21 | — | — | — | 84,00% | — | — | 77,78% | — | — | — |
+| 22 | — | — | — | 88,00% | — | — | 81,48% | — | — | — |
+| 23 | — | — | — | 92,00% | — | — | 85,19% | — | — | — |
+| 24 | — | — | — | 96,00% | — | — | 88,89% | — | — | — |
+| 25 | — | — | — | 100,00% | — | — | 92,59% | — | — | — |
+| 26 | — | — | — | — | — | — | 96,30% | — | — | — |
+| 27 | — | — | — | — | — | — | 100,00% | — | — | — |
+</details>
